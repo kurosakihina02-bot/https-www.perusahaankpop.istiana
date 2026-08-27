@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEO-GEN Entertainment</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --bg:#080810;
+    --card:#12121f;
+    --purple:#a855f7;
+    --purple-dark:#6d28d9;
+    --silver:#d1d5db;
+    --white:#ffffff;
+    --gray:#9ca3af;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--bg);
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:90px 0;
+}
+
+h1,h2,h3{
+    font-weight:700;
+}
+
+
+/* NAVBAR */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(8,8,16,.85);
+    backdrop-filter:blur(10px);
+    z-index:100;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+
+nav{
+    height:80px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+
+.logo{
+    font-size:28px;
+    font-weight:800;
+    color:var(--purple);
+    letter-spacing:2px;
+}
+
+
+.menu{
+    display:flex;
+    gap:30px;
+}
+
+
+.menu a{
+    color:var(--silver);
+    text-decoration:none;
+    transition:.3s;
+}
+
+
+.menu a:hover{
+    color:var(--purple);
+}
+
+
+.btn{
+    padding:14px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+
+.btn-primary{
+    background:var(--purple);
+    color:white;
+}
+
+
+.btn-primary:hover{
+    background:#c084fc;
+    box-shadow:0 0 25px var(--purple);
+}
+
+
+
+/* HERO */
+
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+align-items:center;
+
+background:
+linear-gradient(
+rgba(8,8,16,.75),
+rgba(8,8,16,.95)
+),
+url("https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+
+background-position:center;
+
+}
+
+
+.hero-content{
+
+max-width:750px;
+
+}
+
+
+.hero h1{
+
+font-size:65px;
+
+line-height:1.1;
+
+margin-bottom:25px;
+
+}
+
+
+.hero h1 span{
+
+color:var(--purple);
+
+}
+
+
+.hero p{
+
+font-size:20px;
+
+color:var(--silver);
+
+margin-bottom:40px;
+
+line-height:1.8;
+
+}
+
+
+
+.hero-buttons{
+
+display:flex;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+
+
+/* ABOUT */
+
+
+.about{
+
+background:#0d0d18;
+
+}
+
+
+.about-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:40px;
+
+}
+
+
+
+.about-card{
+
+background:var(--card);
+
+padding:35px;
+
+border-radius:20px;
+
+border:1px solid rgba(168,85,247,.2);
+
+}
+
+
+
+/* ARTIST */
+
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+
+}
+
+
+
+.card{
+
+background:var(--card);
+
+padding:30px;
+
+border-radius:18px;
+
+transition:.4s;
+
+border:1px solid rgba(255,255,255,.05);
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 15px 40px rgba(168,85,247,.25);
+
+}
+
+
+
+.avatar{
+
+height:160px;
+
+border-radius:15px;
+
+background:
+linear-gradient(
+135deg,
+#6d28d9,
+#111827
+);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:50px;
+
+margin-bottom:20px;
+
+}
+
+
+
+/* SERVICES */
+
+
+.service-icon{
+
+font-size:45px;
+
+margin-bottom:20px;
+
+}
+
+
+/* NEWS */
+
+
+.news-card h3{
+
+color:var(--purple);
+
+margin-bottom:15px;
+
+}
+
+
+/* CONTACT */
+
+
+.contact{
+
+text-align:center;
+
+}
+
+
+
+/* FOOTER */
+
+
+footer{
+
+background:#050509;
+
+padding:50px 0;
+
+text-align:center;
+
+color:var(--gray);
+
+border-top:1px solid rgba(255,255,255,.1);
+
+}
+
+
+
+/* MOBILE */
+
+
+@media(max-width:800px){
+
+.menu{
+
+display:none;
+
+}
+
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+
+.about-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+NEO-GEN
+</div>
+
+
+<div class="menu">
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#artists">Artists</a>
+<a href="#services">Services</a>
+<a href="#news">News</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+
+</nav>
+
+</div>
+
+</header>
+
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<div class="hero-content">
+
+<h1>
+
+Creating The Next Generation Of
+<span>K-Pop Stars</span>
+
+</h1>
+
+
+<p>
+
+NEO-GEN Entertainment adalah perusahaan hiburan
+futuristik yang mengembangkan artis global melalui
+musik, teknologi, kreativitas, dan pengalaman digital.
+
+</p>
+
+
+<div class="hero-buttons">
+
+<a href="#artists" class="btn btn-primary">
+Explore Artists
+</a>
+
+
+<a href="#" class="btn btn-primary" onclick="showMessage()">
+Join Community
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<div class="container">
+
+
+<h2>
+Tentang NEO-GEN Entertainment
+</h2>
+
+<br>
+
+
+<div class="about-grid">
+
+
+<div class="about-card">
+
+<h3>
+Our Vision
+</h3>
+
+<p>
+
+Menjadi perusahaan entertainment generasi baru
+yang menghubungkan musik Korea dengan penggemar
+global melalui inovasi dan kreativitas.
+
+</p>
+
+</div>
+
+
+
+<div class="about-card">
+
+<h3>
+Our Mission
+</h3>
+
+<p>
+
+Mengembangkan talenta berbakat, menciptakan karya
+musik berkualitas tinggi, serta membangun komunitas
+penggemar internasional.
+
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<!-- ARTISTS -->
+
+
+<section id="artists">
+
+
+<div class="container">
+
+
+<h2>
+Featured Artists
+</h2>
+
+<br><br>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<div class="avatar">
+🎤
+</div>
+
+<h3>
+NOVA-X
+</h3>
+
+<p>
+Boy group futuristik dengan konsep cyber-pop dan performa energi tinggi.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="avatar">
+⭐
+</div>
+
+<h3>
+LUMINA
+</h3>
+
+<p>
+Girl group dengan konsep elegan, modern, dan vokal berkualitas.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="avatar">
+🎧
+</div>
+
+<h3>
+VOLTAGE
+</h3>
+
+<p>
+Unit musik digital yang menggabungkan K-pop dan teknologi virtual.
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- SERVICES -->
+
+
+<section id="services" class="about">
+
+<div class="container">
+
+
+<h2>
+Entertainment Services
+</h2>
+
+<br><br>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<div class="service-icon">
+🎵
+</div>
+
+<h3>
+Music Production
+</h3>
+
+<p>
+Produksi lagu, album, dan konten musik global.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="service-icon">
+🎬
+</div>
+
+<h3>
+Artist Management
+</h3>
+
+<p>
+Pelatihan, promosi, dan pengembangan karier artis.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="service-icon">
+🌐
+</div>
+
+<h3>
+Global Fan Platform
+</h3>
+
+<p>
+Membangun koneksi digital antara artis dan penggemar.
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<!-- NEWS -->
+
+
+<section id="news">
+
+
+<div class="container">
+
+
+<h2>
+Latest News
+</h2>
+
+<br><br>
+
+
+<div class="cards">
+
+
+<div class="card news-card">
+
+<h3>
+NOVA-X Merilis Album Debut Global
+</h3>
+
+<p>
+Album pertama berhasil menarik perhatian penggemar internasional.
+</p>
+
+</div>
+
+
+
+<div class="card news-card">
+
+<h3>
+NEO-GEN Membuka Training Center Baru
+</h3>
+
+<p>
+Fasilitas baru mendukung pengembangan trainee generasi berikutnya.
+</p>
+
+</div>
+
+
+
+<div class="card news-card">
+
+<h3>
+Konser Virtual Metaverse 2026
+</h3>
+
+<p>
+Pengalaman konser digital dengan teknologi interaktif terbaru.
+</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- CONTACT -->
+
+
+<section id="contact" class="contact">
+
+
+<div class="container">
+
+
+<h2>
+Contact Us
+</h2>
+
+
+<p>
+
+Email:
+info@neogen-entertainment.com
+
+</p>
+
+
+<p>
+
+Seoul • Tokyo • Jakarta • Global Office
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<footer>
+
+<p>
+
+© 2026 NEO-GEN Entertainment.
+All Rights Reserved.
+
+</p>
+
+
+<p>
+
+Official Fan Community • Social Media • Careers
+
+</p>
+
+</footer>
+
+
+
+<script>
+
+function showMessage(){
+
+alert(
+"✨ Welcome to NEO-GEN Entertainment!\n\nJoin our global K-pop community and discover the next generation of artists."
+);
+
+}
+
+</script>
+
+
+</body>
+
+</html>
